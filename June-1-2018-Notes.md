@@ -7,22 +7,23 @@
 1. Any other business
 
 # Attendees
-Natalie Bates
+```
 Bill Lucnik
-Jeff Hanson
-Steve Martin
-Ryan Grant
+Jeff Hanson, HPE
+Steve Martin, Cray
+Ryan Grant, SNL
 Lee Ward
-Barry Rountree
-Matt Kappel
-Ram
-Jim Laros
-Kevin Pedretti
-Sid Jana
-Martha for Todd
+Barry Rountree, LLNL
+Matt Kappel, Cray
+Ram Nagappan, Intel
+Jim Laros, SNL
+Kevin Pedretti, SNL
+Sid Jana, Intel
+Martha for Todd, IBM
+```
 
 # Discussion
-Open compute group trying to develop open plaforms. Invited PowerAPI and GeoPM people. Looking for common api for power management. They seemed more interested in Power API. Ryan is going to lean on them to join. Some vendors were interested in making plugins. Ram asked in they were going to do Redfish and PowerAPI. Ryan said they are trying to figure it out. Since we already have Redfish they can just use that. Ryan to provide links and other details.
+Open compute group trying to develop open platforms. Invited PowerAPI and GeoPM people. Looking for common api for power management. They seemed more interested in Power API. Ryan is going to lean on them to join. Some vendors were interested in making plugins. Ram asked in they were going to do Redfish and PowerAPI. Ryan said they are trying to figure it out. Since we already have Redfish they can just use that. Ryan to provide links and other details.
 
 HPE provided updated code. There is one out of date package that will need to be updated to a newer provider of that code. 
 
