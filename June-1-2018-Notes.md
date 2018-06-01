@@ -43,7 +43,7 @@ Ticket number 2 Ryan shared the format with names on front, organizations on the
 * SNL - yes
 
 Ticket number 3 Ryan gave proposal for new function.
-Ryan asked Steve Martin if this was okay with him as Steve had the most issue last time. Steve said it was spot on with the rest of the API. Kevin quibbled that the order of the name looks odd. Ryan said yes this would set a precendce was this is the first of these functions. Steve like Kevin's change of order. Ryan wishes us to vote but with adding of in three places.
+Ryan asked Steve Martin if this was okay with him as Steve had the most issue last time. Steve said it was spot on with the rest of the API. Kevin quibbled that the order of the name looks odd. Ryan said yes this would set a precedence was this is the first of these functions. Steve like Kevin's change of order. Ryan wishes us to vote but with adding of in three places.
 
 * Cray - votes yes
 * HPE - votes yes
@@ -52,3 +52,9 @@ Ryan asked Steve Martin if this was okay with him as Steve had the most issue la
 * Intel - yes
 * SNL - yes
 
+Barry asked how hard was it to edit the document. Ryan said it went quite well.
+
+Matt's proposal for real time statistics. Basic idea is during implementation/use of RTS you might have std dev on power. [I missed a couple sentences].
+Steve's summary is you have to tell it what statistic you want when you create the object. But you might not know ahead what you want. So if we change to create an object and then ask question of the object. Minimizes the number of objects that track the same data. Worst case would be getting the wrong data. Max being less than min with sine wave (for example). Plan is Matt will have a pull request before next meeting. Ryan saw it before and there were not technical issues.
+
+Ryan and new issues in spec. He took the Roles/Security policy issue. How shall we specify. If one had a User/Application view one would get just the job that currently belongs to the user. How fine grained if we are going to specify. Example many HPC is you are the user on a node we could give the whole node. If you got just a subset of the node, how to provide that. Barry thinks it would be more persuasive if it was implemented first and then fed it into the spec. LLNL has the controls it needs so it probably doesn't need to be in the spec. Steve said in Trinity project they did whitelisting and there is policy in implementations. He'd like feedback on how it went. He agrees with Barry in principle. Jeff said we might need a bigger sample space on implementations. Steven wondered what does the spec actually says. Too open ended is bad because it becomes less portable. Doing subnode is hard. Jim said API has some details because they didn't want to push SNL and/or HPC view too much. Ryan said there is value to review implementations and see what is missing. A simple document might result. Ryan asked for a summary.  Ryan and Barry will work on a review. Steve/Matt agree to answer questions as needed.
