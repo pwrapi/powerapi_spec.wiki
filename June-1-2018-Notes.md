@@ -7,3 +7,7 @@
 1. Any other business
 
 # Attendees
+Natalie Bates
+Bill Lucnik
+Jeff Hanson
+Steve Martin
