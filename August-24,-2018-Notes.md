@@ -22,6 +22,12 @@ Open Compute Project (Facebook project) has asked Ryan to present. They have sta
 I 
 This may require a new reference implementation.
 
+OCP links: 
+
+https://www.opencompute.org/projects/high-performance-computing
+
+https://www.opencompute.org/wiki/HPC
+
 Ryan wants to get together with the implementors at the companies so he has them before OCP joins. OCP may bring in a lot more people. Ryan will send details on the OCP meetings.
 
 EEHPCWG and Power Stack. 
