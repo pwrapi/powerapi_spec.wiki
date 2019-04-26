@@ -2,7 +2,7 @@ Date: April 26, 2019
 Attendees:
 * Jeff Hanson, HPE
 * Ryan Grant, SNL
-* Natalie
+* Natalie Bates, EEHPCWG
 * Barry Rountree, LLNL
 * Torsten Wilde, HPE
 * Sid Jana, Intel
@@ -23,3 +23,4 @@ A 1.0 version by SC (November) would give everyone time to get proposals and vot
 Ryan to put out a 0.9 version and make available. To give a semi final version for ISC/PowerStack.
 Sid what about reference implementations that adhere?  Should we say they exist?  Yes says Ryan.  However Barry asks what does it mean to be compliant and useful.  Ryan wants to have work on this.  Reference implementation is mostly compliant with the spec. It may have missing features and may not be the most efficient.  Ryan will fix the versioning of reference implementation because it will say 2.1. He will put in some content to address the perceived issue.
 Ryan will package the release as a PDF as 0.9RC and email out withing two weeks.
+Power Stack (aka Intel and LLNL) has SLURM interaction.  This is really preliminary. Ryan and Sid to discuss 1:1 first before bring to either broader community.
