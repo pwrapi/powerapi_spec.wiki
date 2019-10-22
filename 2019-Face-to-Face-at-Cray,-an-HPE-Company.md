@@ -8,7 +8,8 @@ Todd Rosedahl, IBM
 
 On the phone
 Steven Olivier, Sandia
-Sid Jana
+Sid Jana, Intel
+Torsten Wilde, HPE
 
 Ryan had agenda in PowerPoint. He'll upload it.
 
@@ -29,3 +30,7 @@ Todd said ORNL is currently doing control via by subscription to ibm-crassd data
 PA can be both inter device communication and user front end.
 
 Current scope of PA spec is only to system level. Cooling is a facility level.
+
+Tapasya wants a logical view of a system not just a physical view. It is a hard problem that is coming to be needed for less tradition workflows.  See LLNL Flux.
+
+Everywhere we see a swap able component we should ask is this a place for PA.
